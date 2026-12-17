@@ -1,7 +1,7 @@
 # Python Programming Practical
 
 **Name:** Sameer Kumar
-**Roll No / ERP:** RU-25-11271
+**ERP:** RU-25-11271
 
 ## Questions attempted
 
