@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="60">
+  <student id="S01">
+    <name>Aarav Sharma</name>
+    <branch>CSE</branch>
+    <score>88</score>
+    <status>Pass</status>
+  </student>
+  <student id="S02">
+    <name>Diya Patel</name>
+    <branch>CSE</branch>
+    <score>92</score>
+    <status>Pass</status>
+  </student>
+  <student id="S04">
+    <name>Ananya Singh</name>
+    <branch>ECE</branch>
+    <score>71</score>
+    <status>Pass</status>
+  </student>
+  <student id="S06">
+    <name>Isha Reddy</name>
+    <branch>ME</branch>
+    <score>64</score>
+    <status>Pass</status>
+  </student>
+  <student id="S08">
+    <name>Meera Nair</name>
+    <branch>CE</branch>
+    <score>83</score>
+    <status>Pass</status>
+  </student>
+  <student id="S10">
+    <name>Sneha Iyer</name>
+    <branch>ECE</branch>
+    <score>95</score>
+    <status>Pass</status>
+  </student>
+  <student id="S11">
+    <name>Yash Kumar</name>
+    <branch>ME</branch>
+    <score>76</score>
+    <status>Pass</status>
+  </student>
+  <student id="S12">
+    <name>Priya Das</name>
+    <branch>CSE</branch>
+    <score>67</score>
+    <status>Pass</status>
+  </student>
+</students>

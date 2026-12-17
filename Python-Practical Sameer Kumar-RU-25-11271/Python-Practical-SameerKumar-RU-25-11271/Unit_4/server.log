@@ -1,0 +1,25 @@
+2026-12-01 08:00:01 INFO Server started on port 8080
+2026-12-01 08:00:05 INFO Database connection established
+2026-12-01 08:01:12 INFO User login successful for user admin
+2026-12-01 08:03:45 WARNING High memory usage detected on server
+2026-12-01 08:05:10 INFO Request received for page home
+2026-12-01 08:06:22 ERROR Database query failed due to timeout
+2026-12-01 08:07:30 INFO User login successful for user rahul
+2026-12-01 08:09:02 WARNING Slow response detected for page reports
+2026-12-01 08:10:15 ERROR Failed to send email notification
+2026-12-01 08:12:40 INFO Request received for page dashboard
+2026-12-01 08:14:03 INFO Cache cleared successfully
+2026-12-01 08:15:50 WARNING Disk space running low on server
+2026-12-01 08:17:21 INFO User logout successful for user rahul
+2026-12-01 08:19:09 ERROR Database connection lost
+2026-12-01 08:19:30 INFO Database connection established
+2026-12-01 08:21:44 INFO Request received for page profile
+2026-12-01 08:23:18 WARNING Invalid login attempt detected for user guest
+2026-12-01 08:25:00 INFO Backup completed successfully
+2026-12-01 08:27:36 ERROR Failed to load configuration file
+2026-12-01 08:29:12 INFO Request received for page home
+2026-12-01 08:31:55 INFO User login successful for user priya
+2026-12-01 08:33:20 WARNING High memory usage detected on server
+2026-12-01 08:35:48 INFO Server health check passed
+2026-12-01 08:38:01 ERROR Request timeout for page reports
+2026-12-01 08:40:00 INFO Server shutdown initiated

@@ -1,0 +1,87 @@
+{
+    "threshold": 60,
+    "summary": {
+        "CSE": {
+            "count": 4,
+            "mean": 73.5,
+            "min": 47,
+            "max": 92
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 73.67,
+            "min": 55,
+            "max": 95
+        },
+        "ME": {
+            "count": 3,
+            "mean": 59.33,
+            "min": 38,
+            "max": 76
+        },
+        "CE": {
+            "count": 2,
+            "mean": 71.0,
+            "min": 59,
+            "max": 83
+        }
+    },
+    "students": [
+        {
+            "ID": "S01",
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S02",
+            "Name": "Diya Patel",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S04",
+            "Name": "Ananya Singh",
+            "Branch": "ECE",
+            "Score": 71,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S06",
+            "Name": "Isha Reddy",
+            "Branch": "ME",
+            "Score": 64,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S08",
+            "Name": "Meera Nair",
+            "Branch": "CE",
+            "Score": 83,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S10",
+            "Name": "Sneha Iyer",
+            "Branch": "ECE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S11",
+            "Name": "Yash Kumar",
+            "Branch": "ME",
+            "Score": 76,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S12",
+            "Name": "Priya Das",
+            "Branch": "CSE",
+            "Score": 67,
+            "Status": "Pass"
+        }
+    ]
+}
